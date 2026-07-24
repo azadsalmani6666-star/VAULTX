@@ -1,0 +1,307 @@
+.training-page {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  padding-top: 90px;
+}
+
+.training-content {
+  width: 95%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 15px 60px;
+}
+
+.training-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.training-header p {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.training-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.training-tab {
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  padding: 11px 18px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: var(--transition-fast);
+}
+
+.training-tab:hover {
+  color: var(--text-primary);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.training-tab.active {
+  background: var(--accent-primary);
+  color: white;
+  border-color: var(--accent-primary);
+}
+
+.training-card {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow-soft);
+}
+
+.training-card h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.training-about {
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.training-section-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent-primary);
+  margin-bottom: 12px;
+  margin-top: 25px;
+}
+
+.training-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.training-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.training-steps {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  counter-reset: step-counter;
+}
+
+.training-steps li {
+  counter-increment: step-counter;
+  padding: 10px 0 10px 40px;
+  position: relative;
+  border-bottom: 1px solid var(--border-color);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.training-steps li::before {
+  content: counter(step-counter);
+  position: absolute;
+  left: 0;
+  top: 8px;
+  background: var(--accent-primary);
+  color: white;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.training-site-btn {
+  margin-top: 25px;
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--success);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  padding: 13px 22px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: var(--transition-fast);
+}
+
+.training-site-btn:hover {
+  background: var(--success);
+  color: white;
+}
+
+.training-info-box {
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+  margin-bottom: 10px;
+}
+
+.training-info-box p {
+  margin: 6px 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.training-info-box strong {
+  color: var(--text-primary);
+}
+
+.warning-list li {
+  border-bottom: 1px solid rgba(239, 68, 68, 0.2);
+  background: rgba(239, 68, 68, 0.06);
+  padding-left: 10px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  color: #fca5a5;
+}
+
+.training-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.faq-item {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.03);
+  border: none;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.faq-question:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.faq-answer {
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+  border-top: 1px solid var(--border-color);
+}
+
+.training-help-box {
+  margin-top: 25px;
+  background: rgba(139, 92, 246, 0.08);
+  border: 1px solid rgba(139, 92, 246, 0.25);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.training-help-text h4 {
+  color: var(--text-primary);
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.training-help-text p {
+  color: var(--text-secondary);
+  margin: 0;
+  font-size: 13px;
+}
+
+.training-vexa-btn {
+  background: var(--accent-secondary);
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 13px;
+  white-space: nowrap;
+  transition: var(--transition-fast);
+}
+
+.training-vexa-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+}
+
+.training-video-wrapper {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+  background: #000;
+}
+
+.training-video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.important-notes-list li {
+  background: rgba(245, 158, 11, 0.08);
+  border-bottom: 1px solid rgba(245, 158, 11, 0.25);
+  padding-left: 10px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  color: #fcd34d;
+}
+
+@media (max-width: 768px) {
+  .training-page {
+    padding-top: 80px;
+  }
+
+  .training-card {
+    padding: 20px;
+  }
+
+  .training-header h1 {
+    font-size: 26px;
+  }
+}
